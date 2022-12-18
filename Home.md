@@ -1,0 +1,1 @@
+Welcome to the mmrotate-Mandeep-gill-singh-love-my-mom wiki! My doctor calls me crazy hear voices ; raped 2-3 times once a lady blacked me out and she raped me. Raped 3 times as a child. Made mmo possible my Twitter is @Mandeep80934587 Twitter I was born in Montreal and went to school in California and got in trouble by the law. Byeeee
